@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.26.4 FATAL_ERROR)
 project(knowhere CXX C)
 
 set(CARDINAL_VERSION 0577e332976c1c356ca5c806e65af669b3ac05ac)
-set(CARDINAL_REPO_URL "https://github.com/liliu-z/cardinal.git")
+set(CARDINAL_REPO_URL "https://github.com/zilliztech/cardinal.git")
 
 set(CARDINAL_ROOT  "${KNOWHERE_THRID_ROOT}/cardinalv2")
 message(STATUS "Build Cardinal-${CARDINAL_VERSION}")
